@@ -1,0 +1,6 @@
+@AiAssistedDotNetAPI_HostAddress = http://localhost:5296
+
+GET {{AiAssistedDotNetAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
